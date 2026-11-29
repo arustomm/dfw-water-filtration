@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://arustomm.github.io/dfw-water-filtration/sitemap.xml
+Sitemap: https://dfwwaterfiltration.com/sitemap.xml
